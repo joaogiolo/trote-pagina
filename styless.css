@@ -1,13 +1,12 @@
 body {
-    margin:0; font-family:'Segoe UI' , sans-serif;
-    background-color: whitesmoke; color: #333
+    margin: 0; font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7f6; color: #333;
 }
 .menu {
-    background-color: #1e3c72;
-    padding: 15px 0;
-    position: sticky; /* menu fica sempre no topo
-    top: 0; /* posição 0 - posição acima*/
-    z-index: 1000; /* fica sempre por cima dos outros conteúdos*/
+    background-color: #1e3c72;  padding: 15px 0;
+    position: sticky; /* menu fica sempre no topo */
+    top: 0; /* posição 0 - posição acima */
+    z-index: 1000; /*  fica sempre por cima dos outros conteúdos */
     box-shadow: 0 2px 10px rgba(0,0,0,0.2); /* caixa com sombra */
 }
 .menu-container{
@@ -16,30 +15,28 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 
-    0 20px;
+    padding: 0 20px;
 }
-.menu-logo {
+.menu-logo{
     color: white; /* cor branca */
     text-decoration: none; /* link sem estar sublinhado */
     font-weight: bold; /* negrito */
     font-size: 1.2rem; /* 1.2 * 16px */
-    text-transform: uppercase; /* letra maiúscula */ 
+    text-transform: uppercase; /* letra maiúscula */
 }
 .lista {
     list-style: none; display: flex; gap: 20px;
-    margin:0; padding: 0;
+    margin: 0; padding: 0;
 }
 .lista a{
     color: #CBDCF7; text-decoration: none; font-size: 0.9rem;
     font-weight: 500; transition: color 0.3s; 
- 
 }
 .lista a:hover {
     color: #ffffff;
 }
 .cabecalho {
-    background-color: #2e4c82; color: white; padding:60px 20px;
+    background-color: #2e4c82; color: white; padding: 60px 20px;
     text-align: center;
 }
 .cabecalho h1{
@@ -52,76 +49,297 @@ body {
 }
 .principal{
     /* -40px subiu auto embaixo e 40 é na lateral */
-    max-width: 900px; margin: -30px auto 40px; padding: 20px;
+    max-width: 900px; margin: -40px auto 40px; padding: 20px;
 }
-section{
-    background-color: white;
-    margin-bottom: 20px;
+section {
+    background: white;
+    margin: 20px 0;
     padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 5px 15 rgba(0,0,0,1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
-.importante{
+.importante {
     display: flex;
     gap: 20px;
 }
-.card-meta{
-    flex: 1;
-    background: #eef5ff;
-    padding: 15px;
+.card-meta {
+   
+    flex: 1; background: #eef5ff; padding: 15px; border-left: 5px solid #2a5298;
     border-radius: 8px;
-    border-left: 5px solid #2a5298;
 }
 .recompensas ul {
     list-style: none;
     padding: 0;
 }
 .recompensas li {
-    background: #e9f7ef;
-    margin: 8px 0;
-    padding: 10px;
-    border-radius: 5px;
-    color: #27ae60;
-    font-weight: bold
+    background: #e9f7ef; margin: 8px 0; padding: 10px;
+    border-radius: 5px; color: #27ae60; font-weight: bold;
 }
-.texto-introducao p {
-    
-    line-height: 1.6; /* melhora a leitura de textos 
-    longos*/
+
+.texto-introducao {
+    line-height: 1.6;
     margin-bottom: 20px;
-    text-align: justify; /*alinhamento justificado - alinha à esquerda e à direita*/
+    text-align: justify;
 }
+
 .lista-valores {
     list-style: none;
-    padding: 0;
+    padding: 0px;
 }
-.lista-valores li{
-    padding: 15px;
+
+.lista-valores li {
+    list-style: none;
     background: #eef5ff;
-    border-left: 5px solid blue;
-    border-radius: 8px;
+    padding: 15px;
     margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #1e3c72;
 }
+
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
-    background-color: white;
+    background: white;
 }
+
 th, td {
     padding: 15px;
     text-align: left;
     border-bottom: 1px solid #ddd;
 }
-th {
-    color: white;
-    background-color: #2a5298;
 
+th {
+    background-color: #2a5298;
+    color: #fff;
 }
+
 .box-amarela {
     width: 25px;
     height: 25px;
-    border-radius: 4px;
+    border-radius: 8px;
     background: yellow;
+}
 
+/* CSS Provas */
+
+.pilares-container {
+    background-color: lightyellow;
+    border-radius: 20px;
+    padding: 20px;
+    border: 2px dashed orange;
+}
+
+.horas-atividades {
+    background-color: rgb(255, 212, 212);
+    border-left: 4px solid red;
+}
+
+#yellow {
+    color: #FFC000;
+}
+
+.memorias, .acao-social, .figurinhas {
+    background-color: #FFFFE6;
+    border-left: 4px solid #FFC000;
+}
+
+footer {
+    background-color: #1e3c72;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    border-top: 3px solid #FFC000;
+}
+footer p {
+    color: #fff;
+    margin: 5px;
+    font-size: 15px;
+}
+
+/* CSS CRONOGRAMA */
+
+.body-cron {
+    min-height: 100dvh;
+}
+
+.footer-cron {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.evento {
+    margin-bottom: 25px;
+    position: relative; /* Considera exatamente onde o elemento está */ 
+}
+
+.evento::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    left: -27px;
+    top: 5px;
+}
+
+.time-line {
+    border-left: 3px solid #1e3c72;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.grid-locais {
+    display: flex;
+}
+
+.unidade {
+    flex: 1;
+    background-color: #f4f7f6;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 8px;
+    border: 1px solid #CBDCF7;
+}
+
+.unidade h4 {
+    color: #1e3c72;
+    margin-top: 0;
+}
+
+/* CSS FORMATO */
+
+.etapas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.etapas-content1 {
+    background-color: #CBDCF7;
+    border-left: 5px solid #1e3c72;
+    margin: 0 20px;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.etapas-content2 {
+    background-color: #CBDCF7;
+    border-left: 5px solid #1e3c72;
+    margin: 0 20px;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.tabela {
+    display: flex;
+    margin-top: 20px;
+}
+
+.coluna {
+    flex: 1;
+}
+
+.tabela h4 {
+    background-color: #1e3c72;
+    color: #fff;
+    padding: 10px;
+    font-size: 14px;
+    padding: 20px;
+}
+
+.coluna ul {
+  list-style: none;
+  padding: 15px;
+}
+
+.coluna li {
+    margin-bottom: 10px;
+    color: #a66a00;
+    font-weight: 500;
+}
+
+.medalhas-honra {
+    background-color: #fffadc;
+    border-left: 4px solid #FFC000;
+}
+
+.container-honra {
+    margin: 30px 0;
+}
+
+#topicos-honra {
+    background-color: #CBDCF7;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 5px;
+    border-left: 4px solid #1e3c72;
+}
+
+/* INTEGRAÇÂO CSS */
+
+.homenagem-content #list-homenagem {
+    color: #c0ad42;
+}
+
+.homenagem-content {
+    padding: 10px;
+}
+
+.exibicao-social {
+    background-color: #fffadc;
+    border-left: 4px solid #FFC000;
+}
+
+.criterios {
+  list-style: none;
+  padding: 15px;
+}
+
+#list-criterios {
+    margin: 0 0 10px 0;
+    color: #a66a00;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+/* CSS CALCULADORA */
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100px;
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.resultado-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #eef5ff;
+    border-left: 5px solid #1e3c72;
+    font-weight: bold;
+    font-size: 1.2rem;
 }
